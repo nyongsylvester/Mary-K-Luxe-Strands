@@ -1,0 +1,368 @@
+:root {
+  --color-ink: #29231f;
+  --color-muted: #73685f;
+  --color-background: #fbf8f4;
+  --color-surface: #f1e8df;
+  --color-accent: #9b654f;
+  --color-accent-dark: #704735;
+  --color-border: #e4d8ce;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  background: var(--color-background);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+.announcement {
+  padding: 0.55rem 1rem;
+  color: #fffaf6;
+  background: var(--color-accent-dark);
+  text-align: center;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+}
+
+.announcement p {
+  margin: 0;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.25rem 6vw;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brand-name {
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.main-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+}
+
+.main-navigation a,
+.footer-navigation a {
+  color: var(--color-ink);
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.main-navigation a:hover,
+.footer-navigation a:hover,
+.text-link:hover,
+.visit-invitation a:hover {
+  color: var(--color-accent);
+}
+
+.header-contact {
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--color-ink);
+  color: var(--color-ink);
+  font-size: 0.82rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header-contact:hover {
+  color: #fff;
+  background: var(--color-ink);
+}
+
+.hero {
+  padding: 7rem 8vw 7.5rem;
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  color: var(--color-accent-dark);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  max-width: 850px;
+  margin: 0 auto;
+  font-family: var(--font-heading);
+  font-size: clamp(3.3rem, 8vw, 6.8rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+}
+
+.hero-description {
+  max-width: 640px;
+  margin: 1.7rem auto 0;
+  color: var(--color-muted);
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.9rem 1.35rem;
+  color: #fff;
+  background: var(--color-accent-dark);
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--color-ink);
+}
+
+.text-link {
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+.brand-introduction,
+.booking-invitation,
+.visit-invitation {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 5.5rem 1.5rem;
+  text-align: center;
+}
+
+.brand-introduction h2,
+.booking-invitation h2,
+.visit-invitation h2,
+.offerings h2 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4.5vw, 3.4rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.brand-introduction > p:last-child,
+.booking-invitation > p:not(.eyebrow),
+.visit-invitation > p:not(.eyebrow) {
+  max-width: 650px;
+  margin: 1.25rem auto 0;
+  color: var(--color-muted);
+}
+
+.offerings {
+  padding: 5rem 7vw;
+  background: #f4eee8;
+  text-align: center;
+}
+
+.offerings h2 {
+  margin-bottom: 2.5rem;
+}
+
+.offering-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+  max-width: 1120px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.offering-card {
+  min-height: 230px;
+  padding: 2rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+}
+
+.offering-card h3 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+
+.offering-card p {
+  color: var(--color-muted);
+}
+
+.offering-card a {
+  color: var(--color-accent-dark);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-underline-offset: 0.2rem;
+}
+
+.booking-invitation {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.booking-invitation .button {
+  margin-top: 1.6rem;
+}
+
+.visit-invitation {
+  max-width: none;
+  padding: 4.5rem 1.5rem;
+  background: var(--color-surface);
+}
+
+.visit-invitation a {
+  display: inline-block;
+  margin-top: 1.3rem;
+  color: var(--color-accent-dark);
+  font-weight: 700;
+  text-underline-offset: 0.25rem;
+}
+
+.site-footer {
+  padding: 3rem 7vw 1.5rem;
+  color: #f9f3ed;
+  background: #302823;
+}
+
+.footer-about,
+.footer-navigation,
+.footer-contact {
+  max-width: 1120px;
+  margin: 0 auto 1.5rem;
+}
+
+.footer-about h2 {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
+.footer-about p,
+.footer-contact p {
+  color: #ded2c8;
+}
+
+.footer-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.footer-navigation a,
+.footer-contact a {
+  color: #fffaf6;
+}
+
+.footer-copyright {
+  max-width: 1120px;
+  margin: 2rem auto 0;
+  padding-top: 1rem;
+  border-top: 1px solid #66584f;
+  color: #cbbdb2;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 800px) {
+  .site-header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.1rem 5vw;
+  }
+
+  .brand-name {
+    width: 100%;
+    text-align: center;
+  }
+
+  .main-navigation {
+    flex-wrap: wrap;
+    gap: 0.8rem 1.2rem;
+  }
+
+  .offering-list {
+    grid-template-columns: 1fr;
+    max-width: 580px;
+  }
+}
+
+@media (max-width: 520px) {
+  .announcement {
+    font-size: 0.68rem;
+  }
+
+  .main-navigation {
+    width: 100%;
+    gap: 0.65rem 1rem;
+  }
+
+  .main-navigation a {
+    font-size: 0.8rem;
+  }
+
+  .header-contact {
+    padding: 0.55rem 0.8rem;
+  }
+
+  .hero {
+    padding: 5rem 1.25rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 15vw, 4.5rem);
+  }
+
+  .hero-description {
+    font-size: 0.95rem;
+  }
+
+  .brand-introduction,
+  .booking-invitation,
+  .visit-invitation {
+    padding: 4rem 1.25rem;
+  }
+
+  .offerings {
+    padding: 4rem 1.25rem;
+  }
+
+  .offering-card {
+    min-height: auto;
+  }
+
+  .footer-navigation {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+}
