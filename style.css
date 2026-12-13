@@ -360,6 +360,7 @@ a {
   .offering-card {
     min-height: auto;
   }
+}
 /* Homepage header and hero redesign */
 .home-page {
   color: #111;
@@ -641,8 +642,9 @@ a {
   .home-hero-tagline {
     max-width: 22rem;
     line-height: 1.6;
-  }
+   }
 }
+@media (max-width: 520px) {
   .footer-navigation {
     flex-direction: column;
     gap: 0.6rem;
