@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Send Mary K Luxe Strands a booking or product enquiry through WhatsApp. Based in Uyo, Akwa Ibom, Nigeria."
+  >
+  <title>Book Me | Mary K Luxe Strands</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .booking-page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem 5rem;
+    }
+
+    .booking-intro {
+      max-width: 720px;
+      margin: 0 auto 2.5rem;
+      text-align: center;
+    }
+
+    .booking-intro h1 {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-size: clamp(2.8rem, 7vw, 5rem);
+      font-weight: 400;
+      line-height: 1.05;
+    }
+
+    .booking-intro p:last-child {
+      color: var(--color-muted);
+    }
+
+    .booking-steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .booking-step {
+      padding: 1rem;
+      border: 1px solid var(--color-border);
+      background: #fff;
+    }
+
+    .booking-step span {
+      display: block;
+      margin-bottom: 0.35rem;
+      color: var(--color-accent-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .booking-step p {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+    }
+
+    .booking-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(250px, 0.8fr);
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .booking-form,
+    .booking-summary {
+      padding: 1.5rem;
+      border: 1px solid var(--color-border);
+      background: #fff;
+    }
+
+    .booking-form h2,
+    .booking-summary h2 {
+      margin-top: 0;
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 400;
+    }
+
+    .form-field {
+      margin-bottom: 1.15rem;
+    }
+
+    .form-field label {
+      display: block;
+      margin-bottom: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      min-height: 46px;
+      padding: 0.7rem;
+      border: 1px solid var(--color-border);
+      border-radius: 0;
+      color: var(--color-ink);
+      background: #fff;
+      font: inherit;
+    }
+
+    .form-field textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .form-help,
+    .booking-summary p {
+      color: var(--color-muted);
+      font-size: 0.9rem;
+    }
+
+    .booking-form button {
+      width: 100%;
+      border: 0;
+      cursor: pointer;
+      font: inherit;
+    }
+
+    .booking-summary {
+      background: var(--color-surface);
+    }
+
+    .booking-summary ul {
+      padding-left: 1.2rem;
+      color: var(--color-muted);
+    }
+
+    .booking-summary li {
+      margin-bottom: 0.55rem;
+    }
+
+    @media (max-width: 760px) {
+      .booking-panel {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .booking-steps {
+        grid-template-columns: 1fr;
+      }
+
+      .booking-page {
+        padding: 3rem 1rem;
+      }
+
+      .booking-form,
+      .booking-summary {
+        padding: 1.1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="announcement">
+    <p>Based in Uyo, Akwa Ibom · Worldwide shipping</p>
+  </div>
+
+  <header class="site-header">
+    <a class="brand-name" href="index.html" aria-label="Mary K Luxe Strands home">
+      Mary K Luxe Strands
+    </a>
+
+    <nav class="main-navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Hair &amp; Beauty</a>
+      <a href="visit-us.html">Visit Us</a>
+      <a href="book.html" aria-current="page">Book Me</a>
+    </nav>
+
+    <a class="header-contact" href="https://wa.me/2347069917660">
+      Chat on WhatsApp
+    </a>
+  </header>
+
+  <main class="booking-page">
+    <section class="booking-intro" aria-labelledby="booking-title">
+      <p class="eyebrow">Mary K Luxe Strands · Uyo, Nigeria</p>
+      <h1 id="booking-title">Let’s talk about your look.</h1>
+      <p>
+        Choose what you’re interested in, share your preferred date and
+        contact details, then send your enquiry to us on WhatsApp.
+      </p>
+    </section>
+
+    <section class="booking-steps" aria-label="How the enquiry works">
+      <div class="booking-step">
+        <span>Step 01</span>
+        <p>Choose a service or product</p>
+      </div>
+
+      <div class="booking-step">
+        <span>Step 02</span>
+        <p>Share your preferred date and time</p>
+      </div>
+
+      <div class="booking-step">
+        <span>Step 03</span>
+        <p>Send your enquiry on WhatsApp</p>
+      </div>
+    </section>
+
+    <div class="booking-panel">
+      <form class="booking-form" id="booking-form">
+        <h2>Your enquiry</h2>
+
+        <div class="form-field">
+          <label for="service">What are you interested in?</label>
+          <select id="service" name="service" required>
+            <option value="">Choose an option</option>
+            <option value="100% raw and donor hair">100% raw and donor hair</option>
+            <option value="customised luxury wig">Customised luxury wig</option>
+            <option value="handcrafted wig and realistic hairline">Handcrafted wig and realistic hairline</option>
+            <option value="glueless wig">Glueless wig</option>
+            <option value="original skincare products">Original skincare products</option>
+            <option value="visiting or collection">Visiting or collection</option>
+            <option value="shipping enquiry">Shipping enquiry</option>
+            <option value="something else">Something else</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="preferred-date">Preferred date</label>
+          <input
+            id="preferred-date"
+            name="preferred-date"
+            type="date"
+            required
+          >
+          <p class="form-help">
+            We’re open Monday to Saturday, 9 AM–8 PM. We’ll confirm
+            availability with you on WhatsApp.
+          </p>
+        </div>
+
+        <div class="form-field">
+          <label for="preferred-time">Preferred time</label>
+          <select id="preferred-time" name="preferred-time" required>
+            <option value="">Choose a time</option>
+            <option>9:00 AM</option>
+            <option>10:00 AM</option>
+            <option>11:00 AM</option>
+            <option>12:00 PM</option>
+            <option>1:00 PM</option>
+            <option>2:00 PM</option>
+            <option>3:00 PM</option>
+            <option>4:00 PM</option>
+            <option>5:00 PM</option>
+            <option>6:00 PM</option>
+            <option>7:00 PM</option>
+            <option>8:00 PM</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="customer-name">Your name</label>
+          <input
+            id="customer-name"
+            name="customer-name"
+            type="text"
+            autocomplete="name"
+            placeholder="Enter your full name"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="customer-phone">Your WhatsApp number</label>
+          <input
+            id="customer-phone"
+            name="customer-phone"
+            type="tel"
+            autocomplete="tel"
+            placeholder="Include your country code"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="customer-email">Email address (optional)</label>
+          <input
+            id="customer-email"
+            name="customer-email"
+            type="email"
+            autocomplete="email"
+            placeholder="you@example.com"
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="customer-notes">Anything else we should know? (optional)</label>
+          <textarea
+            id="customer-notes"
+            name="customer-notes"
+            placeholder="Share your preferred style, product questions, or other details."
+          ></textarea>
+        </div>
+
+        <button class="button" type="submit">
+          Send enquiry on WhatsApp
+        </button>
+      </form>
+
+      <aside class="booking-summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">Before you send</h2>
+        <ul>
+          <li>This demo sends your details to Mary K Luxe Strands on WhatsApp.</li>
+          <li>Your preferred date and time are a request, not a confirmed booking.</li>
+          <li>We’ll reply to confirm availability and discuss next steps.</li>
+          <li>Order processing usually takes 5–7 working days.</li>
+          <li>No payment or deposit is collected on this demo page.</li>
+        </ul>
+        <p>
+          Need to ask a question first?
+          <a href="https://wa.me/2347069917660">Message us on WhatsApp</a>.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <section class="footer-about" aria-labelledby="footer-about-title">
+      <h2 id="footer-about-title">Mary K Luxe Strands</h2>
+      <p>
+        Premium raw and donor hair, handcrafted luxury wigs, glueless
+        styles, and authentic skincare.
+      </p>
+      <p><strong>Pure Quality. Timeless Luxury. Effortless Confidence.</strong></p>
+    </section>
+
+    <nav class="footer-navigation" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Hair &amp; Beauty</a>
+      <a href="visit-us.html">Visit Us</a>
+      <a href="book.html">Book Me</a>
+    </nav>
+
+    <div class="footer-contact">
+      <p>Uyo, Akwa Ibom, Nigeria</p>
+      <p>Monday–Saturday · 9 AM–8 PM</p>
+      <p>Worldwide shipping · 5–7 working days processing</p>
+      <p>
+        WhatsApp:
+        <a href="https://wa.me/2347069917660">+234 706 991 7660</a>
+      </p>
+      <p><a href="tel:+2347069917660">Call us</a></p>
+    </div>
+
+    <p class="footer-copyright">
+      &copy; 2026 Mary K Luxe Strands. All rights reserved.
+    </p>
+  </footer>
+
+  <script>
+    const bookingForm = document.querySelector("#booking-form");
+    const dateInput = document.querySelector("#preferred-date");
+
+    const today = new Date();
+    today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+    dateInput.min = today.toISOString().slice(0, 10);
+
+    bookingForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const date = new Date(`${dateInput.value}T12:00:00`);
+      if (date.getDay() === 0) {
+        alert("We are open Monday to Saturday. Please choose another date.");
+        return;
+      }
+
+      const formData = new FormData(bookingForm);
+
+      const message = [
+        "Hi Mary K Luxe Strands, I would like to make an enquiry.",
+        "",
+        `Interested in: ${formData.get("service")}`,
+        `Preferred date: ${formData.get("preferred-date")}`,
+        `Preferred time: ${formData.get("preferred-time")}`,
+        `Name: ${formData.get("customer-name")}`,
+        `My WhatsApp number: ${formData.get("customer-phone")}`,
+        `Email: ${formData.get("customer-email") || "Not provided"}`,
+        `Additional details: ${formData.get("customer-notes") || "None"}`
+      ].join("\n");
+
+      const whatsappUrl =
+        `https://wa.me/2347069917660?text=${encodeURIComponent(message)}`;
+
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    });
+  </script>
+</body>
+</html>
