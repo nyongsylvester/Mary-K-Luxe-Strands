@@ -31,9 +31,22 @@ The booking form collects an enquiry and opens WhatsApp with the entered details
 
 ## View the site locally
 
-Keep all HTML pages and `style.css` in the same folder. Open `index.html` in a web browser to view the homepage.
+Keep all HTML pages and `style.css` in the same folder. Open `index.html` in a browser to view the homepage.
 
 Alternatively, if Python is installed, run this command from the project folder:
 
 ```bash
 python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000` in your browser.
+
+## Technologies
+
+- HTML
+- CSS
+- JavaScript
+
+## Project status
+
+This is a front-end demo. It does not currently include a product database, online payment processing, appointment management, or a backend.
