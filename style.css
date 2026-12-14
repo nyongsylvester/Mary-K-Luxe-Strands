@@ -650,3 +650,137 @@ a {
     gap: 0.6rem;
   }
 }
+/* Homepage split hero with temporary photo placeholder */
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+  min-height: clamp(440px, 68vh, 700px);
+  padding: clamp(3rem, 6vw, 6rem) clamp(1.5rem, 7vw, 7rem);
+  border-bottom: 1px solid #e5e5e5;
+  background: #fff;
+  text-align: left;
+}
+
+.home-hero-copy {
+  max-width: 560px;
+}
+
+.home-hero-kicker {
+  margin: 0 0 1rem;
+  color: #111;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.home-hero h1 {
+  display: block;
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.7rem, 4.8vw, 5.2rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+}
+
+.home-hero-brand,
+.home-hero-location {
+  display: block;
+  color: rgba(0, 0, 0, 0.38);
+}
+
+.home-hero-location {
+  margin-top: 0.08em;
+}
+
+.home-hero-tagline {
+  max-width: 28rem;
+  margin: 1rem 0 1.6rem;
+  color: #111;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.home-hero-action {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid #111;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.home-hero-action-primary {
+  color: #fff;
+  background: #111;
+}
+
+.home-hero-action-secondary {
+  color: #111;
+  background: #fff;
+}
+
+.home-hero-action-primary:hover {
+  color: #111;
+  background: #fff;
+}
+
+.home-hero-action-secondary:hover {
+  color: #fff;
+  background: #111;
+}
+
+.home-hero-placeholder {
+  display: flex;
+  min-height: clamp(320px, 42vw, 520px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 2rem;
+  border: 1px solid #d8d8d8;
+  color: #444;
+  background: linear-gradient(145deg, #f7f7f7, #e4e4e4);
+  text-align: center;
+}
+
+.home-hero-placeholder span {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+}
+
+.home-hero-placeholder strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 3vw, 3rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+@media (max-width: 760px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    min-height: auto;
+    padding: 3rem 1.25rem;
+  }
+
+  .home-hero-placeholder {
+    min-height: clamp(280px, 75vw, 420px);
+  }
+}
