@@ -806,8 +806,6 @@ a {
   font-size: 0.9rem;
   font-weight: 600;
   list-style: none;
-  text-decoration: underline;
-  text-underline-offset: 0.25rem;
 }
 
 .collection-read-more summary::-webkit-details-marker {
