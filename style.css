@@ -821,7 +821,24 @@ a {
 .collection-read-more[open] summary::after {
   content: "⌃";
 }
+.home-hero h1,
+.collection-introduction h2 {
+  font-family: "Syne", "Arial Black", sans-serif;
+  font-size: clamp(2.3rem, 4.2vw, 4.4rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
 
+.home-hero-brand {
+  color: #111;
+  font-weight: 700;
+}
+
+.home-hero-location {
+  color: rgba(0, 0, 0, 0.38);
+  font-weight: 600;
+}
 .collection-read-more p {
   margin: 1rem auto 0;
   color: var(--color-muted);
