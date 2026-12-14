@@ -141,39 +141,105 @@
     </p>
   </details>
 </section>
+<section class="product-collection" aria-labelledby="offerings-title">
+  <div class="product-collection__intro">
+    <h2 id="offerings-title">Curls &amp; Coils</h2>
+    <p>Defined curls, kinky textures and full-volume coils.</p>
+  </div>
 
-    <section class="offerings" aria-labelledby="offerings-title">
-      <p class="eyebrow">Discover Mary K Luxe Strands</p>
-      <h2 id="offerings-title">Our specialities</h2>
+  <div class="product-carousel">
+    <div class="product-carousel__controls" aria-label="Curls and Coils product controls">
+      <button
+        class="product-carousel__arrow"
+        type="button"
+        aria-label="Previous Curls and Coils products"
+        aria-controls="curls-coils-track"
+        onclick="document.getElementById('curls-coils-track').scrollBy({ left: -260, behavior: 'smooth' })"
+      >←</button>
+      <button
+        class="product-carousel__arrow"
+        type="button"
+        aria-label="Next Curls and Coils products"
+        aria-controls="curls-coils-track"
+        onclick="document.getElementById('curls-coils-track').scrollBy({ left: 260, behavior: 'smooth' })"
+      >→</button>
+    </div>
 
-      <div class="offering-list">
-        <article class="offering-card">
-          <h3>Raw &amp; Donor Hair</h3>
-          <p>
-            Explore premium hair selected for its quality and natural look.
-          </p>
-          <a href="services.html">Discover hair services</a>
-        </article>
+    <div class="product-carousel__track" id="curls-coils-track">
+      <article class="product-card">
+        <div class="product-card__image">
+          <span class="product-card__placeholder-label">Photo coming soon</span>
+          <button class="product-card__cart" type="button" disabled aria-label="Add to cart coming soon" title="Add to cart coming soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 1.9-1.5L21 8H6"></path>
+              <circle cx="10" cy="20" r="1"></circle>
+              <circle cx="18" cy="20" r="1"></circle>
+            </svg>
+          </button>
+          <button class="product-card__quick-view" type="button" disabled>Quick view</button>
+        </div>
+        <div class="product-card__details">
+          <h3>Curls &amp; Coils Sample 01</h3>
+          <p>Price on request</p>
+        </div>
+      </article>
 
-        <article class="offering-card">
-          <h3>Handcrafted Luxury Wigs</h3>
-          <p>
-            Customised wigs with realistic hairlines and easy-to-wear
-            glueless options.
-          </p>
-          <a href="services.html">Explore wig services</a>
-        </article>
+      <article class="product-card">
+        <div class="product-card__image">
+          <span class="product-card__placeholder-label">Photo coming soon</span>
+          <button class="product-card__cart" type="button" disabled aria-label="Add to cart coming soon" title="Add to cart coming soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 1.9-1.5L21 8H6"></path>
+              <circle cx="10" cy="20" r="1"></circle>
+              <circle cx="18" cy="20" r="1"></circle>
+            </svg>
+          </button>
+          <button class="product-card__quick-view" type="button" disabled>Quick view</button>
+        </div>
+        <div class="product-card__details">
+          <h3>Curls &amp; Coils Sample 02</h3>
+          <p>Price on request</p>
+        </div>
+      </article>
 
-        <article class="offering-card">
-          <h3>Original Skincare</h3>
-          <p>
-            Find authentic skincare essentials chosen to complement your
-            beauty routine.
-          </p>
-          <a href="services.html">Ask us about skincare</a>
-        </article>
-      </div>
-    </section>
+      <article class="product-card">
+        <div class="product-card__image">
+          <span class="product-card__placeholder-label">Photo coming soon</span>
+          <button class="product-card__cart" type="button" disabled aria-label="Add to cart coming soon" title="Add to cart coming soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 1.9-1.5L21 8H6"></path>
+              <circle cx="10" cy="20" r="1"></circle>
+              <circle cx="18" cy="20" r="1"></circle>
+            </svg>
+          </button>
+          <button class="product-card__quick-view" type="button" disabled>Quick view</button>
+        </div>
+        <div class="product-card__details">
+          <h3>Curls &amp; Coils Sample 03</h3>
+          <p>Price on request</p>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-card__image">
+          <span class="product-card__placeholder-label">Photo coming soon</span>
+          <button class="product-card__cart" type="button" disabled aria-label="Add to cart coming soon" title="Add to cart coming soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 4h2l2.2 10.5a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 1.9-1.5L21 8H6"></path>
+              <circle cx="10" cy="20" r="1"></circle>
+              <circle cx="18" cy="20" r="1"></circle>
+            </svg>
+          </button>
+          <button class="product-card__quick-view" type="button" disabled>Quick view</button>
+        </div>
+        <div class="product-card__details">
+          <h3>Curls &amp; Coils Sample 04</h3>
+          <p>Price on request</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
     <section class="booking-invitation" aria-labelledby="booking-title">
       <p class="eyebrow">Your next look starts here</p>
