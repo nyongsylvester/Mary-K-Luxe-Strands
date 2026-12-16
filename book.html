@@ -362,17 +362,51 @@
       }
 
       const data = new FormData(form);
+            const formatDate = value => {
+        if (!value) return "No preference";
+
+        const [year, month, day] = value.split("-").map(Number);
+        return new Intl.DateTimeFormat("en-GB", {
+          day: "numeric",
+          month: "long",
+          year: "numeric"
+        }).format(new Date(year, month - 1, day));
+      };
+
+      const formatTime = value => {
+        if (!value) return "No preference";
+
+        const [hours, minutes] = value.split(":").map(Number);
+        const displayHour = hours % 12 || 12;
+        const period = hours >= 12 ? "PM" : "AM";
+
+        return `${displayHour}:${String(minutes).padStart(2, "0")} ${period}`;
+      };
+
+      const notes =
+        String(data.get("customer-notes") || "").trim() ||
+        "No additional details provided.";
+
       const message = [
-        "Hi Mary K Luxe Strands, I would like to send a booking or product enquiry.",
+        "Hello Mary K Luxe Strands,",
         "",
-        `Interested in: ${data.get("service")}`,
-        `Preferred date: ${data.get("preferred-date") || "No preference"}`,
-        `Preferred time: ${data.get("preferred-time") || "No preference"}`,
-        `Name: ${data.get("customer-name")}`,
-        `WhatsApp number: ${data.get("customer-phone")}`,
+        "I’d like to send the following booking or product enquiry.",
+        "",
+        "*REQUEST DETAILS*",
+        `Service or product: ${data.get("service") || "Not selected"}`,
+        `Preferred date: ${formatDate(data.get("preferred-date"))}`,
+        `Preferred time: ${formatTime(data.get("preferred-time"))}`,
+        "",
+        "*MY CONTACT DETAILS*",
+        `Name: ${data.get("customer-name") || "Not provided"}`,
+        `WhatsApp number: ${data.get("customer-phone") || "Not provided"}`,
         `Email: ${data.get("customer-email") || "Not provided"}`,
-        `Additional details: ${data.get("customer-notes") || "None"}`
-      ].join("\\n");
+        "",
+        "*ADDITIONAL DETAILS*",
+        notes,
+        "",
+        "Please confirm availability and the next steps. Thank you."
+      ].join("\n");
 
       const url = `https://wa.me/2347069917660?text=${encodeURIComponent(message)}`;
       window.open(url, "_blank", "noopener,noreferrer");
