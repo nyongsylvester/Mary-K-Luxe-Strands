@@ -1528,3 +1528,56 @@ a {
     width: 100%;
   }
 }
+/* Keep the closing CTA heading on one line and reduce its size */
+.moment-cta h2 {
+  font-size: clamp(1.84rem, 4.8vw, 3.6rem);
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .moment-cta {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .moment-cta h2 {
+    font-size: clamp(1rem, 4.8vw, 1.5rem);
+    letter-spacing: -0.05em;
+  }
+}
+/* Match the closing CTA to the Radelshair cosmetics yellow */
+.moment-cta {
+  color: #111;
+  background: #F7D93E;
+}
+
+.moment-cta__eyebrow,
+.moment-cta h2 span {
+  color: #594B00;
+}
+
+.moment-cta__inner > p:not(.moment-cta__eyebrow) {
+  color: #2B260B;
+}
+
+.moment-cta__button {
+  border-color: #111;
+  color: #fff;
+  background: #111;
+}
+
+.moment-cta__button:hover {
+  color: #111;
+  background: transparent;
+}
+
+.moment-cta__button-secondary {
+  border-color: #111;
+  color: #111;
+  background: transparent;
+}
+
+.moment-cta__button-secondary:hover {
+  color: #fff;
+  background: #111;
+}
