@@ -1109,7 +1109,327 @@ a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* Book Us page */
+.book-page {
+  color: #111;
+  background: #fff;
+}
 
+.book-page .booking-page {
+  width: min(1240px, 100%);
+  margin: 0 auto;
+  padding: clamp(3rem, 7vw, 6rem) clamp(1.25rem, 5vw, 3.5rem);
+}
+
+.booking-intro {
+  max-width: 780px;
+  margin-bottom: 2.5rem;
+}
+
+.booking-intro .eyebrow,
+.booking-section-number,
+.booking-summary-eyebrow {
+  color: #666;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.booking-intro h1 {
+  margin: 0;
+  font-family: "Syne", "Arial Black", sans-serif;
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 0.98;
+  text-transform: uppercase;
+}
+
+.booking-intro h1 span {
+  color: #888;
+}
+
+.booking-intro > p:not(.eyebrow) {
+  max-width: 690px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.booking-location-note {
+  padding: 1rem;
+  border-left: 2px solid #111;
+  background: #f5f5f5;
+}
+
+.booking-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.booking-step {
+  padding: 1rem 0;
+  border-top: 1px solid #111;
+}
+
+.booking-step p {
+  margin: 0.5rem 0 0;
+  font-family: "Syne", "Arial Black", sans-serif;
+}
+
+.booking-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(280px, 0.8fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.booking-form,
+.booking-summary {
+  min-width: 0;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border: 1px solid #dedede;
+  background: #fff;
+}
+
+.booking-form-section + .booking-form-section {
+  margin-top: 2rem;
+  padding-top: 1.7rem;
+  border-top: 1px solid #e5e5e5;
+}
+
+.booking-form-section h2,
+.booking-summary h2,
+.booking-summary h3 {
+  font-family: "Syne", "Arial Black", sans-serif;
+  font-weight: 600;
+}
+
+.booking-form-section h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+}
+
+.booking-service-fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.booking-service-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.booking-service-option {
+  display: block;
+  cursor: pointer;
+}
+
+.booking-service-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.booking-service-card {
+  display: flex;
+  min-height: 140px;
+  height: 100%;
+  flex-direction: column;
+  padding: 1.1rem;
+  border: 1px solid #dedede;
+  background: #fff;
+}
+
+.booking-service-card strong {
+  font-family: "Syne", "Arial Black", sans-serif;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.booking-service-card small {
+  margin-top: 0.6rem;
+  color: #666;
+  line-height: 1.45;
+}
+
+.booking-service-link {
+  margin-top: auto;
+  padding-top: 0.8rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.booking-service-option input:checked + .booking-service-card {
+  border-color: #111;
+  box-shadow: inset 0 0 0 1px #111;
+  background: #f7f7f7;
+}
+
+.booking-service-option input:focus-visible + .booking-service-card {
+  outline: 2px solid #111;
+  outline-offset: 3px;
+}
+
+.booking-date-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.form-field {
+  margin-bottom: 1.1rem;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form-field label span {
+  color: #777;
+  font-weight: 400;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  min-height: 47px;
+  padding: 0.75rem;
+  border: 1px solid #cfcfcf;
+  border-radius: 0;
+  color: #111;
+  background: #fff;
+  font: inherit;
+}
+
+.form-field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.booking-help {
+  color: #666;
+  font-size: 0.87rem;
+  line-height: 1.5;
+}
+
+.booking-submit {
+  display: flex;
+  width: 100%;
+  min-height: 52px;
+  justify-content: space-between;
+  padding: 0.9rem 1.15rem;
+  border: 1px solid #111;
+  color: #fff;
+  background: #111;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.booking-submit:hover {
+  color: #111;
+  background: #fff;
+}
+
+.booking-summary {
+  position: sticky;
+  top: 1rem;
+  border-color: #111;
+  color: #fff;
+  background: #111;
+}
+
+.booking-summary-eyebrow,
+.booking-summary-note,
+.booking-summary li,
+.booking-summary-contact {
+  color: #ccc;
+}
+
+.booking-summary h2 {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+}
+
+.booking-summary-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid #454545;
+}
+
+.booking-summary-list dt {
+  color: #bbb;
+  font-size: 0.84rem;
+}
+
+.booking-summary-list dd {
+  max-width: 58%;
+  margin: 0;
+  font-size: 0.84rem;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.booking-summary-note,
+.booking-summary li,
+.booking-summary-contact {
+  font-size: 0.83rem;
+  line-height: 1.55;
+}
+
+.booking-summary a {
+  color: #fff;
+}
+
+.book-page .site-footer {
+  color: #fff;
+  background: #111;
+}
+
+.book-page .footer-navigation a,
+.book-page .footer-contact a {
+  color: #fff;
+}
+
+@media (max-width: 860px) {
+  .booking-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 620px) {
+  .booking-steps,
+  .booking-service-options,
+  .booking-date-grid {
+    grid-template-columns: 1fr;
+  }
+}
 @media (max-width: 560px) {
   .services-page .offering-list {
     grid-template-columns: 1fr;
