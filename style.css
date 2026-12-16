@@ -1698,3 +1698,7 @@ a {
     gap: 1.3rem 1rem;
   }
 }
+/* Enlarge the Shop Wig collection heading by about 20% */
+.collection-introduction h2 {
+  font-size: clamp(2.76rem, 5.04vw, 5.28rem);
+}
